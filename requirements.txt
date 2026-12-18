@@ -1,6 +1,8 @@
 python-ms-core==0.0.27
-fastapi
-uvicorn
-pydantic-settings
+fastapi==0.128.1
+starlette==0.50.0
+uvicorn==0.54.0
+pydantic==2.9.2
+pydantic-settings==2.8.1
 osw-incline==0.0.4
 psutil
